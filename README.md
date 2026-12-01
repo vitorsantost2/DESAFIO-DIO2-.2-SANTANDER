@@ -10,6 +10,12 @@ Projeto desenvolvido como parte do desafio de código da **Digital Innovation On
 
 ---
 
+
+⚠️ Nota de transparência: A estruturação e formatação desta documentação foram realizadas com o auxílio de uma Inteligência Artificial. Todo o conteúdo técnico, códigos e o passo a passo aqui descritos foram fornecidos e validados por mim com base nas atividades desenvolvidas em aula..⚠️ 
+
+
+
+
 ## 📚 1. Sobre o desafio
 
 O curso propõe a criação de dois cenários simulados:
@@ -351,7 +357,6 @@ O conhecimento adquirido neste desafio contribui para minha evolução profissio
 
 **Autor:** Vitor Santos  
 **Curso:** Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger — DIO
-
 **Finalidade:** Projeto educacional e análise técnica de segurança da informação.
-
 **Ambiente:** Estudos controlados, com dados fictícios e demonstrações não destrutivas.
+
