@@ -7,11 +7,8 @@ Projeto desenvolvido como parte do desafio de código da **Digital Innovation On
 > Este repositório possui finalidade exclusivamente educacional. O objetivo é compreender, em nível conceitual e técnico, como ameaças como ransomware e keyloggers funcionam, para que profissionais de TI, NOC, suporte técnico e segurança da informação possam identificar, mitigar e prevenir esse tipo de ataque em ambientes reais.
 >
 > As demonstrações disponibilizadas utilizam dados fictícios e não implementam captura global de teclado, exfiltração de informações ou criptografia destrutiva de arquivos.
-
 ---
-
-
-⚠️ Nota de transparência: A estruturação e formatação desta documentação foram realizadas com o auxílio de uma Inteligência Artificial. Todo o conteúdo técnico, códigos e o passo a passo aqui descritos foram fornecidos e validados por mim com base nas atividades desenvolvidas em aula..⚠️ 
+⚠️ Nota de transparência: A estruturação e a formatação desta documentação foram realizadas com o auxílio de uma Inteligência Artificial. Todo o conteúdo técnico, códigos e etapas aqui descritos foram fornecidos e validados por mim com base nas atividades desenvolvidas em aula. Esse direcionamento permitiu que a IA compreendesse o escopo da atividade e auxiliasse na organização de um material didático, seguro e adequado para publicação sobre Ransomware e Keylogger.⚠️ 
 
 
 
